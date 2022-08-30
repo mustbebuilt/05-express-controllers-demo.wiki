@@ -51,6 +51,16 @@ var staffDataPromise = async () => {
 };
 staffDataPromise();
 
+// Posting Route
+router.post("/search", function (req, res) {
+  console.info("posted");
+  console.dir(req.body);
+  console.info(req.body.searchValue);
+  return res.render("search", {
+    title: "Sample of Posting Data",
+    msg: req.body.searchValue,
+  });
+});
 
 
 ```
